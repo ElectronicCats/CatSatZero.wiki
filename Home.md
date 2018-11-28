@@ -1,4 +1,4 @@
-Revisión 0.1 August 2018
+Revisión 0.2 Nov 2018
 
 by ElectronicaCats
 
