@@ -1,8 +1,9 @@
 ![Contador Giger](https://img.staticbg.com/thumb/large/oaupload/banggood/images/B8/15/80a5542f-5a45-4f45-b3d8-52357cf4029f.jpg)
 
 # Usando el contador Geiger con CatSat Zero
+Esta sección ha sido especialmente creada para el lanzamiento de Soria, España
 
-Lo primero que debes hacer el identificar el conector P3
+Lo primero que debes hacer es identificar el conector P3 de la tarjeta, para después conectar el arduino MKR1300 con la tarjeta de la siguiente manera:
 
 **Geiger --- CatSat Zero**
 
@@ -12,18 +13,17 @@ GND    -->   GND
 
 VIN    -->   digital 4
 
-En el arduino IDE abrir el ejemplo de "CatSat1_with_Geiger" cargar el firmware al picosatelite el programa, abrir el monitor serial y empezar a ver los datos
+Ahora es necesario abrir el arduino IDE y abrir el ejemplo de "CatSat1_with_Geiger" para cargar el firmware al picosatelite, abrir el monitor serial y empezar a ver los datos
 
  
 La unidad predeterminada es CMP, contador por minuto que podría ser convertido a uSv/h con el índice 151 (151CPM = 1uSv/h para el tubo M4011 GM).
 
-## Calibration
+## Calibración
 
 Para calibración revisar el [documento](https://github.com/ElectronicCats/CatSatZero/blob/master/Expansions/DIY%20Geiger%20Counter%20Kit-v1.1/En_Calibration_GMv1.1.pdf) para el tubo M4011 GM
 
 ## Para checar que trabaja
 
-Ir al índice
 Para probar la placa del sensor de radiación, hemos utilizado vidrio de americio y uranio.
 
 **Prueba de gamma:**
