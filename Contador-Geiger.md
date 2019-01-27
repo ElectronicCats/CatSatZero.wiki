@@ -72,4 +72,6 @@ Si calculamos el promedio (por hora) de radiación que obtenemos al dividir el n
 * 100000 μSv: la dosis anual más baja probablemente está relacionada con un mayor riesgo de cáncer
 * 2000000 μSv - Intoxicación severa por radiación (a veces fatal)
 
+### Referencias
+
 [Fuente](https://www.cooking-hacks.com/documentation/tutorials/geiger-counter-radiation-sensor-board-arduino-raspberry-pi-tutorial)
