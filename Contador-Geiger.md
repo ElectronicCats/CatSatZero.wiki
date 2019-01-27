@@ -1,3 +1,5 @@
+![Contador Giger](https://img.staticbg.com/thumb/large/oaupload/banggood/images/B8/15/80a5542f-5a45-4f45-b3d8-52357cf4029f.jpg)
+
 # Usando el contador Geiger con CatSat Zero
 
 Lo primero que debes hacer el identificar el conector P3
