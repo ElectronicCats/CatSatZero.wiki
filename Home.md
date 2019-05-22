@@ -1,3 +1,5 @@
+![CatSatZero](https://github.com/ElectronicCats/CatSatZero/raw/master/catsatzero.jpg)
+
 Revisión 0.4 Feb 2019
 
 by ElectronicaCats
